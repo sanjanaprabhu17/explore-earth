@@ -1,0 +1,15 @@
+{
+  "name": "explore-earth",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Explore Earth - Production 3D Travel Exploration Application",
+  "scripts": {
+    "dev": "concurrently -n CLIENT,SERVER -c cyan,magenta \"npm run dev --prefix client\" \"npm run dev --prefix server\"",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server",
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
